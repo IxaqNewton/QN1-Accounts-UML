@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
-        SavingsAccount saving = new SavingsAccount("SAV001", 100000, 5);
-        CurrentAccount current = new CurrentAccount("CUR001", 50000, 20000);
+        SavingsAccount saving = new SavingsAccount("SAVING001", 1000000, 5);
+        CurrentAccount current = new CurrentAccount("CURRENT001", 500000, 20000);
  
         Customer customer = new Customer("Ixaq Newton");
         customer.addAccount(saving);
